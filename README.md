@@ -13,7 +13,7 @@ Skrypt pozwalający na weryfikację zgodności kopii pliku z jego oryginałem pr
 ## Uruchomienie skryptu
 Formuła wywołania skryptu:
 ```bash
-$ ./compare.sh <ścieżka_do_katalogu_referencyjnego> <ścieżka_do_katalogu_porównawczego>
+$ ./compare.sh ścieżka_do_katalogu_referencyjnego ścieżka_do_katalogu_porównawczego
 ```
 Oba parametry są wymagane.
 
@@ -48,7 +48,7 @@ Skrypt pozwalający na wykrycie celowej zmiany rozszerzenia pliku w jego nazwie.
 ## Uruchomienie skryptu
 Formuła wywołania skryptu:
 ```bash
-$ ./scan.sh <ścieżka_do_katalogu> <parametr_only>
+$ ./scan.sh ścieżka_do_katalogu [only]
 ```
 Parametr `only` jest opcjonalnym parametrem, który powoduje wyświetlenie wyłącznie plików uznanych za podejrzane (dla czytelności wyników).
 
