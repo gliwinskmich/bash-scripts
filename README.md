@@ -6,7 +6,7 @@ Zawiera:
 1. Skrypt `compare.sh`
 2. Skrypt `scan.sh`
 
-# 1. Skrypt `compare.sh`
+## 1. Skrypt `compare.sh`
 
 Skrypt pozwalający na weryfikację zgodności kopii pliku z jego oryginałem przy użyciu sum kontrolnych SHA-256. Skrypt sprawdza, czy pliki zostały zmodyfikowane, usunięte lub dodane
 
@@ -41,7 +41,7 @@ Porównywanie zakończone.
 
 ```
 
-# 2. Skrypt `scan.sh`
+## 2. Skrypt `scan.sh`
 
 Skrypt pozwalający na wykrycie celowej zmiany rozszerzenia pliku w jego nazwie. Wykorzystuje on narzędzie `file`, które automatycznie sprawdza tzw. "magic numbers" (sygnatury plików) i porównuje je z rzeczywistą zawartością, niezależnie od rozszerzenia. Plik, który w systemie przedstawia się jako np. plik PDF w rzeczywistości może być szkodliwym plikiem wykonywalnym.
 
